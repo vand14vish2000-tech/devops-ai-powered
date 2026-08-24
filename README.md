@@ -6,5 +6,7 @@ Check it out [here](https://trainwithshubham.ai)
 
 - Introduction to devops and cloud 
 - linux for Deops
+- Computer Networking
+- Git and GitHub
 
  
