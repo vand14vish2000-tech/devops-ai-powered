@@ -1,6 +1,6 @@
 # Devops - Zero to Hero [AI Powered]
 
-Check it out [here] (https://trainwithshubham.ai)
+Check it out [here](https://trainwithshubham.ai)
 
 ## Topics
 
