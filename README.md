@@ -8,6 +8,5 @@ Check it out [here](https://trainwithshubham.ai)
 - linux for Deops
 - Computer Networking
 - Git and GitHub
-- ansible 
 
  
