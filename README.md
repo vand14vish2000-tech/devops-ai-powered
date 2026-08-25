@@ -14,7 +14,7 @@ Check it out [here](https://trainwithshubham.ai)
 - Mini Project  
 - Github action 
 - Jenkins
-
+- Kubernates
 
 Git Docs 
 
