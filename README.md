@@ -19,6 +19,8 @@ Note- Always do a day of assignment from #90daysofdevops
 - Kubernates
 - AWS
 - terraform 
+- Ansible 
+
 
 
 
