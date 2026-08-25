@@ -14,6 +14,7 @@ Check it out [here](https://trainwithshubham.ai)
 Git Docs 
 
 - Merge VS Rebase
-- Git Fundamental 
+- Git Fundamental
+- Git Advance - now we are doing second commit branch  
 
  
