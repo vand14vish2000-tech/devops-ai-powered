@@ -8,7 +8,10 @@ Check it out [here](https://trainwithshubham.ai)
 - linux for Deops
 - Computer Networking
 - Git and GitHub
-- ansible 
+- github advance
+- docker Funadamental 
+- phase 1 MCQ exam 
+- Mini Project  
 
 
 Git Docs 
@@ -16,6 +19,8 @@ Git Docs
 - Merge VS Rebase
 - Git Fundamental
 - Git Advance - now we are doing second commit branch
-- commit d for the git advANCE  
+- commit d for the git advANCE
+
+  
 
  
