@@ -18,9 +18,9 @@ Note- Always do a day of assignment from #90daysofdevops
 - Jenkins
 - Kubernates
 - AWS
-- terraform 
+- terraform
 - Ansible 
-
+- Observability
 
 
 
