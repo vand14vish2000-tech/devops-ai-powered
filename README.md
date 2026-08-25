@@ -15,6 +15,7 @@ Git Docs
 
 - Merge VS Rebase
 - Git Fundamental
-- Git Advance - now we are doing second commit branch  
+- Git Advance - now we are doing second commit branch
+- commit d for the git advANCE  
 
  
