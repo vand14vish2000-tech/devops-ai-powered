@@ -12,6 +12,8 @@ Check it out [here](https://trainwithshubham.ai)
 - docker Funadamental 
 - phase 1 MCQ exam 
 - Mini Project  
+- Github action 
+- Jenkins
 
 
 Git Docs 
@@ -20,6 +22,7 @@ Git Docs
 - Git Fundamental
 - Git Advance - now we are doing second commit branch
 - commit d for the git advANCE
+
 
   
 
