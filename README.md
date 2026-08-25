@@ -18,6 +18,13 @@ Note- Always do a day of assignment from #90daysofdevops
 - Jenkins
 - Kubernates
 - AWS
+- terraform 
+
+
+
+
+
+
 
 Git Docs 
 
