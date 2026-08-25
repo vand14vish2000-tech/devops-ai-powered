@@ -17,6 +17,7 @@ Note- Always do a day of assignment from #90daysofdevops
 - Github action 
 - Jenkins
 - Kubernates
+- AWS
 
 Git Docs 
 
