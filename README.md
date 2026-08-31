@@ -35,6 +35,7 @@ Git Docs
 
 
 - [TBD] to be desided hackathone
+- job prep
   
 
  
