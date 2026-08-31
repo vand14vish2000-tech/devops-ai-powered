@@ -25,11 +25,6 @@ Note- Always do a day of assignment from #90daysofdevops
 - Observability
 
 
-
-
-
-
-
 Git Docs 
 
 - Merge VS Rebase
@@ -38,6 +33,8 @@ Git Docs
 - commit d for the git advANCE
 
 
+
+- [TBD] to be desided hackathone
   
 
  
