@@ -20,6 +20,8 @@ Note- Always do a day of assignment from #90daysofdevops
 - AWS
 - terraform
 - Ansible 
+- Phase 2 MCQ exam
+- Mini project 
 - Observability
 
 
